@@ -13,6 +13,14 @@ import antigravityIcon from '../assets/icons/antigravity.svg';
 import claudeIcon from '../assets/icons/claude.svg';
 import mongodbIcon from '../assets/icons/mongodb.svg';
 import githubIcon from '../assets/icons/github.svg';
+import googlecloudIcon from '../assets/icons/googlecloud.svg';
+import kubernetesIcon from '../assets/icons/kubernetes.svg';
+import terraformIcon from '../assets/icons/terraform.svg';
+import dockerIcon from '../assets/icons/docker.svg';
+import gitlabIcon from '../assets/icons/gitlab.svg';
+import linuxIcon from '../assets/icons/linux.svg';
+import bashIcon from '../assets/icons/bash.svg';
+import azureIcon from '../assets/icons/azure.svg';
 
 const iconMap = {
   react: reactIcon,
@@ -25,6 +33,14 @@ const iconMap = {
   claude: claudeIcon,
   mongodb: mongodbIcon,
   github: githubIcon,
+  googlecloud: googlecloudIcon,
+  kubernetes: kubernetesIcon,
+  terraform: terraformIcon,
+  docker: dockerIcon,
+  gitlab: gitlabIcon,
+  linux: linuxIcon,
+  bash: bashIcon,
+  azure: azureIcon,
 };
 
 const SkillCard = ({ skill, index }) => (

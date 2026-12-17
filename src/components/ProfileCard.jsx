@@ -88,13 +88,13 @@ const ProfileCard = () => {
 
         {/* Bio */}
         <p className="text-[#767676] text-[15px] leading-relaxed px-10 mt-5 mb-6 font-medium">
-          Building smart interfaces and intelligent systems, from pixel to pipeline.
+          Building cloud infrastructure and the software that runs on it, from pixel to pipeline.
         </p>
 
         {/* Social Icons */}
         <div className="flex items-center gap-3 pb-5">
           <a 
-            href="https://www.linkedin.com/in/ionut-cenan/" 
+            href="https://www.linkedin.com/in/cenanionut/"
             target="_blank" 
             rel="noopener noreferrer"
             aria-label="LinkedIn profile"
@@ -112,7 +112,7 @@ const ProfileCard = () => {
             <Github size={22} aria-hidden="true" />
           </a>
           <a 
-            href="mailto:contact@ionutcenan.com" 
+            href="mailto:cenanionutadrian@gmail.com"
             aria-label="Send email"
             className="p-[11px] text-[#FF5D01] hover:scale-110 transition-transform duration-200"
           >

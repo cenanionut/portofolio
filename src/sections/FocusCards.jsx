@@ -1,5 +1,5 @@
 import React from 'react';
-import { Layers, Layout, ArrowRight } from 'lucide-react'; 
+import { Layers, Cloud, ArrowRight } from 'lucide-react';
 import { scrollToElement } from '../utils/scrollUtils';
 
 const OrangeCardSVG = () => (
@@ -49,7 +49,7 @@ const FocusCards = () => {
         style={{ backgroundColor: 'rgb(244, 108, 56)' }}
         tabIndex={0}
         role="button"
-        aria-label="Interactive Apps & Motion Design - View Projects"
+        aria-label="Full-Stack Apps & Interactive UI - View Projects"
         onClick={() => {
           scrollToElement('projects');
         }}
@@ -68,7 +68,7 @@ const FocusCards = () => {
 
         <div className="relative z-10 flex items-end justify-between">
             <h3 className="font-['Poppins'] font-medium text-[24px] leading-[1.1] text-white text-left max-w-[80%]">
-              INTERACTIVE APPS &<br/>MOTION DESIGN
+              FULL-STACK APPS<br/>& INTERACTIVE UI
             </h3>
             
             <div className="w-[44px] h-[44px] border border-white/30 rounded-[8px] flex items-center justify-center shrink-0 transition-colors group-hover:bg-white/10 group-active:bg-white/10" aria-hidden="true">
@@ -83,7 +83,7 @@ const FocusCards = () => {
         style={{ backgroundColor: 'rgb(197, 255, 65)' }}
         tabIndex={0}
         role="button"
-        aria-label="Enterprise Automation & Agentic Robots - View Experience"
+        aria-label="Cloud Infrastructure & CI/CD Automation - View Experience"
         onClick={() => {
           scrollToElement('experience');
         }}
@@ -97,12 +97,12 @@ const FocusCards = () => {
         <GreenCardSVG />
 
         <div className="relative z-10 w-[38px] h-[38px] mb-[40px]">
-          <Layout className="text-[rgb(21,19,18)] w-full h-full" strokeWidth={1.5} />
+          <Cloud className="text-[rgb(21,19,18)] w-full h-full" strokeWidth={1.5} />
         </div>
 
         <div className="relative z-10 flex items-end justify-between">
             <h3 className="font-['Poppins'] font-medium text-[24px] leading-[1.1] text-[rgb(21,19,18)] text-left max-w-[80%]">
-             ENTERPRISE AUTOMATION & AGENTIC ROBOTS
+             CLOUD INFRASTRUCTURE & CI/CD AUTOMATION
             </h3>
 
             <div className="w-[44px] h-[44px] border border-[rgb(21,19,18)]/20 rounded-[8px] flex items-center justify-center shrink-0 transition-colors group-hover:bg-[rgb(21,19,18)]/5 group-active:bg-[rgb(21,19,18)]/5" aria-hidden="true">

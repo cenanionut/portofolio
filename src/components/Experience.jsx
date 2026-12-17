@@ -2,6 +2,12 @@ import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { usePortfolioData } from '../hooks/usePortfolioData';
 
+// Highlights mark their lead phrase with **bold**, like the CV
+const renderBold = (text) =>
+  text.split('**').map((part, i) =>
+    i % 2 ? <strong key={i} className="text-white font-semibold">{part}</strong> : part
+  );
+
 const ExperienceCard = ({ item }) => (
   <motion.div 
     className="flex flex-col gap-4 py-8 first:pt-0 group mb-8"
@@ -15,11 +21,22 @@ const ExperienceCard = ({ item }) => (
         {item.company}
     </h3>
 
-    {/* Role & Description */}
-    <p className="text-[#999999] text-[18px] leading-relaxed max-w-[800px]">
+    {/* Role, Stack & Highlights */}
+    <div className="text-[#999999] text-[18px] leading-relaxed max-w-[800px]">
         <strong className="text-white block mb-1">{item.role}</strong>
-        {item.description}
-    </p>
+        {item.stack && (
+          <span className="block text-[#666666] text-[15px] italic mb-3">{item.stack}</span>
+        )}
+        {item.highlights ? (
+          <ul className="list-disc pl-5 flex flex-col gap-2 text-[16px] marker:text-[#FF6B00]">
+            {item.highlights.map((point, i) => (
+              <li key={i}>{renderBold(point)}</li>
+            ))}
+          </ul>
+        ) : (
+          item.description
+        )}
+    </div>
 
     {/* Date */}
     <span className="text-[#666666] font-mono text-sm tracking-widest uppercase">
@@ -51,8 +68,8 @@ const Experience = () => {
         viewport={{ once: true }}
         transition={{ duration: 0.5 }}
       >
-        <span className="sr-only">4 Years of Experience</span>
-        <span className="block text-white" aria-hidden="true">4 YEARS OF</span>
+        <span className="sr-only">5 Years of Experience</span>
+        <span className="block text-white" aria-hidden="true">5 YEARS OF</span>
         <span className="block text-[#333333]" aria-hidden="true">EXPERIENCE</span>
       </motion.h2>
 

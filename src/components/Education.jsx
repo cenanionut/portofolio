@@ -31,9 +31,11 @@ const EducationCard = ({ item }) => {
           {item.issuer} <span className="text-[#666666] mx-2">–</span> {item.date}
         </p>
 
-        <p className="text-[#666666] text-[14px] mt-1">
-          Technologies: <span className="text-[#999999]">{item.technologies}</span>
-        </p>
+        {item.technologies && (
+          <p className="text-[#666666] text-[14px] mt-1">
+            Technologies: <span className="text-[#999999]">{item.technologies}</span>
+          </p>
+        )}
       </div>
     </motion.div>
   );

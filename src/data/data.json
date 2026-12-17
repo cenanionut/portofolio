@@ -2,26 +2,25 @@
   "education": [
     {
       "id": 1,
-      "title": "The Modern React Bootcamp (Hooks, Context, NextJS, Router)",
-      "issuer": "Udemy",
-      "date": "February 2025",
-      "technologies": "React, React Hooks, Context API, Next.js, React Router, Styled Components, JSS, and more.",
-      "iconType": "react",
-      "iconColor": "#61DAFB"
+      "title": "Bachelor of Science in Electronics, Telecommunications and Information Technology",
+      "issuer": "Technical University of Cluj-Napoca",
+      "date": "2017 – 2021",
+      "iconType": "university",
+      "iconColor": "#FFFFFF"
     },
     {
       "id": 2,
-      "title": "The Web Developer Bootcamp 2024",
-      "issuer": "Udemy",
-      "date": "November 2024",
-      "technologies": "Modern JavaScript, APIs, SQL, MongoDB, Ajax, NodeJS and more.",
-      "iconType": "react",
-      "iconColor": "#61DAFB"
+      "title": "AWS Cloud Quest: Cloud Practitioner",
+      "issuer": "Amazon Web Services",
+      "date": "2023",
+      "technologies": "Cloud computing fundamentals, core AWS services (12 hands-on labs)",
+      "iconType": "aws",
+      "iconColor": "#FF9900"
     },
     {
       "id": 3,
-      "title": "CS50x: Introduction to Computer Science",
-      "issuer": "Harvard University",
+      "title": "CS50's Introduction to Computer Science",
+      "issuer": "Harvard Online",
       "date": "November 2024",
       "technologies": "C, Python, SQL, Algorithms, Data Structures, Cybersecurity, Artificial Intelligence, and more.",
       "iconType": "harvard",
@@ -29,24 +28,6 @@
     },
     {
       "id": 4,
-      "title": "Agentic Automation Associate",
-      "issuer": "UiPath",
-      "date": "September 2025",
-      "technologies": "Agentic Automation",
-      "iconType": "uipath",
-      "iconColor": "#FA4616"
-    },
-    {
-      "id": 5,
-      "title": "Unity Essentials Pathway & Junior Programmer",
-      "issuer": "Unity Technologies Corporation",
-      "date": "April 2025",
-      "technologies": "Game Development · Unity",
-      "iconType": "unity",
-      "iconColor": "#FFFFFF"
-    },
-    {
-      "id": 6,
       "title": "Learn to Code in Python: Programming beginner to advanced",
       "issuer": "Udemy",
       "date": "January 2025",
@@ -55,64 +36,108 @@
       "iconColor": "#3776AB"
     },
     {
-      "id": 7,
-      "title": "Typescript: The Complete Developer's Guide",
+      "id": 5,
+      "title": "Automate the Boring Stuff with Python Programming",
       "issuer": "Udemy",
-      "date": "In progress",
-      "technologies": "Typescript, React, Redux, Node.js, Express, MongoDB, and more.",
-      "iconType": "typescript",
-      "iconColor": "#3178C6"
+      "date": "January 2023",
+      "technologies": "Python, scripting and task automation",
+      "iconType": "python",
+      "iconColor": "#3776AB"
     },
     {
-      "id": 8,
-      "title": "React - The Complete Guide 2025 (incl. Next.js, Redux)",
+      "id": 6,
+      "title": "The Modern React Bootcamp (Hooks, Context, NextJS, Router)",
       "issuer": "Udemy",
-      "date": "In progress",
-      "technologies": "React, Hooks, Redux, React Router, Next.js, Best Practices and way more.",
+      "date": "February 2025",
+      "technologies": "React, React Hooks, Context API, Next.js, React Router, Styled Components, JSS, and more.",
       "iconType": "react",
       "iconColor": "#61DAFB"
     },
     {
-      "id": 9,
-      "title": "Fundamentals of digital marketing",
-      "issuer": "Google",
-      "date": "Issued May 2022",
-      "technologies": "SEO, SEM, Social Media, Content Marketing, Email Marketing, and more.",
-      "iconType": "google",
-      "iconColor": "#4285F4"
+      "id": 7,
+      "title": "The Web Developer Bootcamp 2024",
+      "issuer": "Udemy",
+      "date": "November 2024",
+      "technologies": "Modern JavaScript, APIs, SQL, MongoDB, Ajax, NodeJS and more.",
+      "iconType": "react",
+      "iconColor": "#61DAFB"
     }
   ],
   "experience": [
     {
       "id": 1,
-      "role": "Software Engineer",
+      "role": "DevOps Engineer",
       "company": "Endava",
-      "period": "Jan 2021 - Present",
-      "description": "Delivered full-stack solutions for international insurance platforms, driving API integrations, AI-powered automation workflows, and ISO 27001-compliant systems that eliminated manual processes at scale."
+      "period": "Jun 2022 - Present",
+      "stack": "GCP, GKE, Kubernetes, Docker, Terraform, GitLab CI/CD, Linux, Bash",
+      "highlights": [
+        "**Designed and maintained scalable cloud infrastructure** on GCP, using Terraform and Infrastructure as Code (IaC).",
+        "**Automated builds, testing and deployments** across multiple environments with optimised GitLab CI/CD pipelines.",
+        "**Managed Kubernetes clusters** on Google Kubernetes Engine (GKE), keeping applications scalable, available and reliable.",
+        "**Automated provisioning and configuration management** through reusable Terraform modules.",
+        "**Implemented monitoring, logging and alerting** to improve system observability and incident response.",
+        "**Managed cloud security**, including IAM permissions, secrets and infrastructure access controls.",
+        "**Troubleshot infrastructure and deployment issues** across development, staging and production environments.",
+        "**Worked with software engineering teams** to improve deployment workflows, infrastructure reliability and efficiency.",
+        "**Contributed to cloud cost optimisation**, disaster recovery strategies and infrastructure performance improvements."
+      ]
     },
     {
       "id": 2,
-      "role": "Electronic Technician",
-      "company": "Ultratech Int",
-      "period": "2021",
-      "description": "Diagnosed and resolved complex industrial HMI failures, reduced equipment downtime through preventative maintenance, and mentored junior technicians to strengthen overall team performance."
+      "role": "Software Engineer",
+      "company": "Endava",
+      "period": "Nov 2021 - Jun 2022",
+      "stack": "React, TypeScript, .NET, REST APIs, low-code development, UiPath, Agile",
+      "highlights": [
+        "Full-stack engineer on a multi-market insurance platform, working across technical design, React and TypeScript front ends, .NET services and low-code development frameworks.",
+        "Covered release management and production support alongside feature development."
+      ]
     },
     {
       "id": 3,
-      "role": "Online Computer Science Tutor",
-      "company": "Freelance (Self employed)",
-      "period": "Seasonal 2020",
-      "description": "Delivered 50+ personalized C++ lessons to high school students, adapting teaching strategies to individual learning styles and measurably improving their problem-solving skills."
+      "role": "Electronic Technician",
+      "company": "Ultratech Int",
+      "period": "Jan 2021 - Nov 2021",
+      "highlights": [
+        "**Halved production line downtime** across 30 machines by tracing recurring Human Machine Interface failures to root cause and putting a preventative maintenance protocol in place.",
+        "**Cut ramp-up time from 8 weeks to 4** for 10 junior technicians by documenting recurring fault trees and coaching them through structured diagnostic technique."
+      ]
     },
     {
       "id": 4,
+      "role": "Online Computer Science Tutor",
+      "company": "Freelance",
+      "period": "Aug 2020",
+      "highlights": [
+        "**Helped 8 of 10 students improve by a grade band** over 50+ one-to-one C++ lessons targeting each student's specific gaps."
+      ]
+    },
+    {
+      "id": 5,
       "role": "Sales Team Lead",
-      "company": "Clock Advertising",
-      "period": "2019 - 2020",
-      "description": "Led and coordinated a sales team across live events, managing performance, providing structured feedback, and ensuring smooth operations under fast-paced, high-pressure environments."
+      "company": "Clock",
+      "period": "Jul 2019 - Nov 2019",
+      "highlights": [
+        "Supervised a team of sales representatives at festivals including Electric Castle, Jazz in the Park and Alandala.",
+        "Led the team in approaching festival attendees and promoting the company's products across multi-day events.",
+        "Monitored performance and coached representatives on sales technique through direct, in-the-moment feedback.",
+        "Coordinated with other departments so materials and resources were in place before each event, and managed the schedule to keep the team on-site and ready throughout.",
+        "Analysed sales data and reported to management on team performance and areas for improvement."
+      ]
     }
   ],
   "projects": [
+    {
+      "id": "dashboard",
+      "title": "Life Dashboard",
+      "description": "Web App – Self-hosted personal dashboard bundling job search, payday, subscriptions, wishlist, and task board trackers behind Google sign-in.",
+      "tags": ["React", "TypeScript", "Node.js + Express", "PostgreSQL"],
+      "link": "#",
+      "image": "/dashboard.png",
+      "url": "",
+      "githubUrl": "https://github.com/cenanionut/life-dashboard",
+      "videoSlug": "dashboard"
+    },
     {
       "id": "insurance",
       "title": "DocuSafe",
@@ -186,79 +211,68 @@
       "url": "",
       "githubUrl": "",
       "videoSlug": ""
-    },
-    {
-      "id": "dashboard",
-      "title": "Life Dashboard",
-      "description": "Web App – Self-hosted personal dashboard bundling job search, payday, subscriptions, wishlist, and task board trackers behind Google sign-in.",
-      "tags": ["React", "TypeScript", "Node.js + Express", "PostgreSQL"],
-      "link": "#",
-      "image": "/dashboard.png",
-      "url": "",
-      "githubUrl": "https://github.com/cenanionut/life-dashboard",
-      "videoSlug": "dashboard"
     }
   ],
   "skills": [
     {
-      "id": "react",
-      "name": "React.js",
-      "category": "Frontend UI Library",
-      "icon": "react"
+      "id": "gcp",
+      "name": "Google Cloud Platform",
+      "category": "Cloud Platform",
+      "icon": "googlecloud"
     },
     {
-      "id": "nodejs",
-      "name": "Node.js",
-      "category": "Server-Side Runtime",
-      "icon": "nodejs"
+      "id": "gke",
+      "name": "Google Kubernetes Engine",
+      "category": "Managed Kubernetes",
+      "icon": "kubernetes"
     },
     {
-      "id": "typescript",
-      "name": "TypeScript",
-      "category": "Typed JavaScript Superset",
-      "icon": "typescript"
+      "id": "kubernetes",
+      "name": "Kubernetes",
+      "category": "Container Orchestration",
+      "icon": "kubernetes"
     },
     {
-      "id": "firebase",
-      "name": "Google Firebase",
-      "category": "Cloud Backend Platform",
-      "icon": "firebase"
+      "id": "terraform",
+      "name": "Terraform",
+      "category": "Infrastructure as Code",
+      "icon": "terraform"
+    },
+    {
+      "id": "docker",
+      "name": "Docker",
+      "category": "Containerization",
+      "icon": "docker"
+    },
+    {
+      "id": "gitlab",
+      "name": "GitLab CI/CD",
+      "category": "CI/CD Pipelines",
+      "icon": "gitlab"
+    },
+    {
+      "id": "linux",
+      "name": "Linux",
+      "category": "Server Operating System",
+      "icon": "linux"
+    },
+    {
+      "id": "bash",
+      "name": "Bash",
+      "category": "Shell Scripting",
+      "icon": "bash"
+    },
+    {
+      "id": "azure",
+      "name": "Microsoft Azure",
+      "category": "Cloud Platform",
+      "icon": "azure"
     },
     {
       "id": "python",
       "name": "Python",
-      "category": "General-Purpose Language",
+      "category": "Scripting & Automation",
       "icon": "python"
-    },
-    {
-      "id": "uipath",
-      "name": "UiPath",
-      "category": "Enterprise RPA Platform",
-      "icon": "uipath"
-    },
-    {
-      "id": "antigravity",
-      "name": "Antigravity",
-      "category": "AI-Powered Coding Agent",
-      "icon": "antigravity"
-    },
-    {
-      "id": "claude",
-      "name": "Claude",
-      "category": "Conversational AI Model",
-      "icon": "claude"
-    },
-    {
-      "id": "mongodb",
-      "name": "MongoDB",
-      "category": "NoSQL Document Database",
-      "icon": "mongodb"
-    },
-    {
-      "id": "github",
-      "name": "Git & GitHub",
-      "category": "Version Control & Collaboration",
-      "icon": "github"
     }
   ]
 }
